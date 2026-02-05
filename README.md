@@ -1,6 +1,12 @@
 ![Build Status](https://github.com/ccmenu/ccmenu2/actions/workflows/build-and-test.yaml/badge.svg?branch=main)
 
-# CCMenu
+# CCMenu (Fork)
+
+> **This is a fork of [ccmenu/ccmenu2](https://github.com/ccmenu/ccmenu2) with support for GitHub fine-grained Personal Access Tokens (PATs).** This allows you to use a PAT with minimal permissions (Actions read-only, Contents read-only) instead of the broad `repo` scope required by OAuth.
+>
+> For build instructions, see [DEVELOPMENT.md](DEVELOPMENT.md).
+
+---
 
 CCMenu shows the status of builds on CI/CD servers in the menu bar.
 
